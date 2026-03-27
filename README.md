@@ -51,9 +51,9 @@ Le modèle permet :
 
 Une attention particulière est portée à :
 
-* la **significativité statistique**
-* la **qualité de l’ajustement**
-* les **limites du modèle**
+* la significativité statistique
+* la qualité de l’ajustement
+* les limites du modèle
 
 ---
 
@@ -71,9 +71,9 @@ Ce travail illustre :
 
 Ce projet s’inscrit dans une démarche de préparation aux formations exigeantes en :
 
-* Data Science
-* Économie quantitative
+* finance quantitative, ingenierie statistique et financière
 * Mathématiques appliquées
+* data science
 
 ---
 
@@ -87,7 +87,7 @@ Ce projet s’inscrit dans une démarche de préparation aux formations exigeant
 
 ##  Auteur
 
-Abdel MOUSSA (Moi-même).
+Abdel MOUSSA (Moi-même) .
 
 ---
 
