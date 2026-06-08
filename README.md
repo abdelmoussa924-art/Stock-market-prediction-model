@@ -64,7 +64,6 @@ Ce travail illustre :
 * Une capacité à passer de la théorie à la pratique
 * Une maîtrise des fondements de la modélisation statistique
 * Une approche structurée et rigoureuse de l’analyse de données
-* <img width="989" height="989" alt="image" src="https://github.com/user-attachments/assets/f5f09c23-1b82-4876-b144-5cd7805f53e6" />
 
 
 ---
